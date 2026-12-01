@@ -10,6 +10,17 @@ Amazon Prime Video Android app – and lets you build your own "To watch" and "H
   <img src="images/detail.jpg" alt="Badges on the title page" width="320">
 </p>
 
+## Why this exists
+
+I kept running into the same problems in the app:
+
+- It kept showing me titles with **no audio in my language**.
+- Many titles were simply **not available** to me, and that was not always obvious at first glance.
+
+So the core of this patch is a set of markers: **is there audio**, **are there subtitles**, and
+**is it included in your plan**. The "To watch" list came from another everyday annoyance: the app
+often lost a film I had stopped halfway through.
+
 > **Early version.** This patch works, but it is still rough around the edges and needs polishing.
 > Feedback, bug reports and ideas are very welcome – open an issue or get in touch.
 
@@ -61,8 +72,8 @@ Every tile gets two small buttons:
   results once the list reloads.
 
 "To watch" is deliberately simple. It is meant as a short-term memory: a way to keep a title at
-hand for a while, nothing more. The app sometimes loses a title you were about to watch, which is
-why this alternative exists. Please do not expect anything fancy from it – it is not a replacement
+hand for a while, nothing more. The app sometimes loses a title you were about to watch or had
+stopped halfway, which is why this alternative exists. Please do not expect anything fancy from it – it is not a replacement
 for the official Watchlist.
 
 Long-press a tile for the same actions in a menu. The floating bookmark button (with a counter)
