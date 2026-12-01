@@ -21,6 +21,12 @@ So the core of this patch is a set of markers: **is there audio**, **are there s
 **is it included in your plan**. The "To watch" list came from another everyday annoyance: the app
 often lost a film I had stopped halfway through.
 
+### Also on the web
+
+The first version of this idea was a **Chrome extension** for the Prime Video website, with similar
+functionality: [Prime-Video-Filters-Languages](https://github.com/etet100/Prime-Video-Filters-Languages).
+This repository is the Android version, as a Morphe patch.
+
 > **Early version.** This patch works, but it is still rough around the edges and needs polishing.
 > Feedback, bug reports and ideas are very welcome – open an issue or get in touch.
 
